@@ -1,0 +1,3 @@
+Full Name: Shaswata Panda
+GitHub Profile: https://github.com/shaswata-26
+Most challenging part: The most challenging part was keeping role-based access secure on the backend while also making each dashboard simple and role-specific on the frontend.
