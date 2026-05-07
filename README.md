@@ -5,7 +5,7 @@ Next.js frontend for the SkillBridge attendance management MVP. The app provides
 ## Live URL
 
 ```text
-https://skill-bridge-attendance-management-system-frontend-iq90euq70.vercel.app/
+https://skill-bridge-attendance-management-khaki.vercel.app/
 ```
 
 ## Stack
