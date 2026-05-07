@@ -8,6 +8,26 @@ Next.js frontend for the SkillBridge attendance management MVP. The app provides
 https://skill-bridge-attendance-management-system-frontend-iq90euq70.vercel.app/
 ```
 
+## Demo Accounts
+
+Create these accounts in Clerk with email/password login enabled, then sign in from `/sign-in`.
+
+All demo accounts use:
+
+```text
+SkillBridge@123
+```
+
+| Role | Email |
+|---|---|
+| Student | `student@test.com` |
+| Trainer | `trainer@test.com` |
+| Institution | `institution@test.com` |
+| Programme Manager | `pm@test.com` |
+| Monitoring Officer | `monitor@test.com` |
+
+If a demo account opens onboarding, keep the preselected role and save once to create the app profile.
+
 ## Stack
 
 - Next.js App Router

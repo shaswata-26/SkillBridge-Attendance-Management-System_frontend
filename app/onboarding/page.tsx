@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useAuth, useUser } from "@clerk/nextjs";
 import { useRouter } from "next/navigation";
 import { Button } from "@/components/Button";
@@ -17,6 +17,14 @@ const roles: Array<{ value: Role; label: string }> = [
   { value: "MONITORING_OFFICER", label: "Monitoring Officer" },
 ];
 
+const demoRoleByEmail: Record<string, Role> = {
+  "student@test.com": "STUDENT",
+  "trainer@test.com": "TRAINER",
+  "institution@test.com": "INSTITUTION",
+  "pm@test.com": "PROGRAMME_MANAGER",
+  "monitor@test.com": "MONITORING_OFFICER",
+};
+
 export default function OnboardingPage() {
   const router = useRouter();
   const { getToken } = useAuth();
@@ -27,6 +35,19 @@ export default function OnboardingPage() {
   const [institutionName, setInstitutionName] = useState("SkillBridge Demo Institution");
   const [error, setError] = useState("");
   const [loading, setLoading] = useState(false);
+
+  useEffect(() => {
+    const primaryEmail = user?.primaryEmailAddress?.emailAddress;
+    if (!primaryEmail) return;
+
+    setName((currentName) => currentName || user.fullName || "");
+    setEmail(primaryEmail);
+
+    const demoRole = demoRoleByEmail[primaryEmail.toLowerCase()];
+    if (demoRole) {
+      setRole(demoRole);
+    }
+  }, [user?.fullName, user?.primaryEmailAddress?.emailAddress]);
 
   async function submit() {
     try {
