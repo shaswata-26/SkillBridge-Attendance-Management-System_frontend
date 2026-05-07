@@ -2,6 +2,12 @@
 
 Next.js frontend for the SkillBridge attendance management MVP. The app provides Clerk sign-in/sign-up, onboarding, role-based dashboard routing, and UI workflows for students, trainers, institutions, programme managers, and monitoring officers.
 
+## Live URL
+
+```text
+https://skill-bridge-attendance-management-system-frontend-iq90euq70.vercel.app/
+```
+
 ## Stack
 
 - Next.js App Router
